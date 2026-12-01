@@ -1852,9 +1852,6 @@
         },
         "staves": {
           "$ref": "#/$defs/staff-count"
-        },
-        "transposition": {
-          "$ref": "#/$defs/part-transposition"
         }
       },
       "required": [
@@ -1926,6 +1923,12 @@
             "$ref": "#/$defs/positioned-text"
           },
           "type": "array"
+        },
+        "transpositions": {
+          "items": {
+            "$ref": "#/$defs/positioned-transposition"
+          },
+          "type": "array"
         }
       },
       "required": [
@@ -1939,29 +1942,6 @@
     },
     "part-short-name": {
       "type": "string"
-    },
-    "part-transposition": {
-      "allOf": [
-        {
-          "$ref": "#/$defs/global-attrs"
-        }
-      ],
-      "properties": {
-        "interval": {
-          "$ref": "#/$defs/interval"
-        },
-        "keyFifthsFlipAt": {
-          "$ref": "#/$defs/integer-signed"
-        },
-        "prefersWrittenPitches": {
-          "type": "boolean"
-        }
-      },
-      "required": [
-        "interval"
-      ],
-      "type": "object",
-      "unevaluatedProperties": false
     },
     "perform-options": {
       "allOf": [
@@ -2099,6 +2079,26 @@
       },
       "required": [
         "text"
+      ],
+      "type": "object",
+      "unevaluatedProperties": false
+    },
+    "positioned-transposition": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/global-attrs"
+        }
+      ],
+      "properties": {
+        "position": {
+          "$ref": "#/$defs/rhythmic-position"
+        },
+        "transposition": {
+          "$ref": "#/$defs/transposition"
+        }
+      },
+      "required": [
+        "transposition"
       ],
       "type": "object",
       "unevaluatedProperties": false
@@ -3069,6 +3069,29 @@
       ],
       "type": "integer"
     },
+    "transposition": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/global-attrs"
+        }
+      ],
+      "properties": {
+        "interval": {
+          "$ref": "#/$defs/interval"
+        },
+        "keyFifthsFlipAt": {
+          "$ref": "#/$defs/integer-signed"
+        },
+        "prefersWrittenPitches": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "interval"
+      ],
+      "type": "object",
+      "unevaluatedProperties": false
+    },
     "tremolo-single": {
       "allOf": [
         {
@@ -3222,7 +3245,7 @@
       "type": "string"
     }
   },
-  "$id": "https://w3c-cg.github.io/mnx/docs/mnx-schema.json/version/64",
+  "$id": "https://w3c-cg.github.io/mnx/docs/mnx-schema.json/version/65",
   "$ref": "#/$defs/root",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "description": "An encoding of Common Western Music Notation.",

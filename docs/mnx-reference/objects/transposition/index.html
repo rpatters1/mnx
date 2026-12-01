@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>The transposition object | MNX specification</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="../../../static/styles.css">
+
+</head>
+
+<body class="has-sidenav">
+<div class="topnav">
+    <button id="toggle" class="toggle">
+        <svg viewBox="0 0 100 80" width="16" height="16" fill="currentColor">
+          <rect width="100" height="20" rx="8"></rect>
+          <rect y="30" width="100" height="20" rx="8"></rect>
+          <rect y="60" width="100" height="20" rx="8"></rect>
+        </svg>
+    </button>
+    <a class="logo" href="../../../">
+        <span class="logo-text">MNX specification</span>
+    </a>
+</div>
+
+
+<div class="content">
+    <nav class="sidenav">
+        <ul>
+<li><a href="../../../">Home</a></li>
+<li><a href="../">Reference</a>
+    <ul>
+    <li><a href="../">Objects</a></li>
+    <li><a href="../../examples/">Example documents</a></li>
+    <li><a href="../../../mnx-schema.json">Raw JSON Schema</a></li>
+    </ul>
+</li>
+<li><a href="../../../comparisons/musicxml/">MNX and MusicXML</a></li>
+</ul>
+    </nav>
+    <main>
+    
+<p class="breadcrumb">
+    <a href="../../../">MNX specification</a> &gt;
+    <a href="../../">MNX reference</a> &gt;
+    <a href="../">Objects</a> &gt;
+    transposition
+</p>
+
+<h1>The transposition object</h1>
+
+<p><b>Type:</b> Dictionary</p>
+
+
+
+
+<p>Describes an instrument transposition, including the transposition interval and number of fifths at which key signatures "flip" enharmonically.</p>
+
+
+
+<h2>Attributes</h2>
+
+<table>
+<thead>
+<tr>
+    <th>Name</th>
+    <th>Type</th>
+    <th>Required?</th>
+    <th>Description</th>
+</tr>
+</thead>
+
+
+<tr>
+    <td><nobr><b>interval</b></nobr></td>
+    <td>
+        
+        <a href="../interval/">interval</a>
+        
+    </td>
+    <td>Yes</td>
+    <td></td>
+</tr>
+
+<tr>
+    <td><nobr><b>keyFifthsFlipAt</b></nobr></td>
+    <td>
+        
+        <a href="../integer-signed/">integer (signed)</a>
+        
+    </td>
+    <td>No</td>
+    <td>When transposing key signatures to accommodate this part, "keyFifthsFlipsAt" describes the point at which the key signature "flips" enharmonically (to avoid an overly large number of sharps or flats).<br><br>Non-negative values (including 0) mean "subtract 12 fifths," and negative values means "add 12." If this value isn't provided, default behavior is to <em>not</em> flip the key signature.</td>
+</tr>
+
+<tr>
+    <td><nobr><b>prefersWrittenPitches</b></nobr></td>
+    <td>
+        
+        <a href="../boolean/">boolean</a>
+        
+    </td>
+    <td>No</td>
+    <td>Specifies that this instrument prefers displaying written pitches (e.g., transposed pitches) even in the context of concert-pitch scores.<br><br>By convention, this is applied to piccolos, glockenspiels and double basses.<br><br>If not provided, this should be interpreted as false.</td>
+</tr>
+
+
+</table>
+
+
+<p>Plus <a href="../global-attrs/">globally available attributes</a>:
+<b>_c</b>, <b>_x</b>, <b>id</b>
+</p>
+
+
+
+
+
+
+
+<h2>Parent objects</h2>
+
+<p>This object is used by the following parent objects:</p>
+
+<ul>
+
+<li><a href="../positioned-transposition/">positioned transposition</a>: "transposition"</li>
+
+</ul>
+
+
+
+
+<h2 id="examples">Examples</h2>
+
+<p>This object is used in the following examples:</p>
+<p>
+
+<nobr><a href="../../examples/key-signature-flips/">Key signatures (transposed with flips)</a></nobr>,
+
+<nobr><a href="../../examples/key-signature-flips-default/">Key signatures (transposed without flips)</a></nobr>
+
+</p>
+
+
+
+    </main>
+</div>
+
+
+<script type="text/javascript" src="../../../static/global.js"></script>
+
+</body>
+</html>

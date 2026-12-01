@@ -58,7 +58,7 @@
 
 
 
-<p>If a part&#x27;s transposition doesn&#x27;t specify &quot;keyFifthsFlipAt&quot;, the key signature never flips enharmonically, no matter how many sharps or flats result.<br><br>Both E♭ parts here transpose up a major sixth, so the concert key signatures of 4 and 6 sharps become written key signatures of 7 and 9 sharps. The first part uses &quot;keyFifthsFlipAt&quot;: 7, so these become 5 flats and 3 flats. The second part omits &quot;keyFifthsFlipAt&quot;, so the second measure has 9 sharps, including two double sharps.</p>
+<p>If a transposition doesn&#x27;t specify &quot;keyFifthsFlipAt&quot;, the key signature never flips enharmonically, no matter how many sharps or flats result.<br><br>Both E♭ parts here transpose up a major sixth, so the concert key signatures of 4 and 6 sharps become written key signatures of 7 and 9 sharps. The first part uses &quot;keyFifthsFlipAt&quot;: 7, so these become 5 flats and 3 flats. The second part omits &quot;keyFifthsFlipAt&quot;, so the second measure has 9 sharps, including two double sharps.</p>
 
 
 
@@ -123,20 +123,24 @@
                      }
                   }
                ],
-               <a class="tag" href="../../objects/part-measure/">"sequences"</a>: []
+               <a class="tag" href="../../objects/part-measure/">"sequences"</a>: [],
+               <a class="tag" href="../../objects/part-measure/">"transpositions"</a>: [
+                  {
+                     <a class="tag" href="../../objects/positioned-transposition/">"transposition"</a>: {
+                        <a class="tag" href="../../objects/transposition/">"interval"</a>: {
+                           <a class="tag" href="../../objects/interval/">"halfSteps"</a>: <a class="tag" href="../../objects/integer-signed/">9</a>,
+                           <a class="tag" href="../../objects/interval/">"staffDistance"</a>: <a class="tag" href="../../objects/integer-signed/">5</a>
+                        },
+                        <b class="markuphl"><a class="tag" href="../../objects/transposition/">"keyFifthsFlipAt"</a>:</b> <b class="markuphl"><a class="tag" href="../../objects/integer-signed/">7</a></b>
+                     }
+                  }
+               ]
             },
             {
                <a class="tag" href="../../objects/part-measure/">"sequences"</a>: []
             }
          ],
-         <a class="tag" href="../../objects/part/">"name"</a>: <a class="tag" href="../../objects/part-name/">"in E♭ +7"</a>,
-         <a class="tag" href="../../objects/part/">"transposition"</a>: {
-            <a class="tag" href="../../objects/part-transposition/">"interval"</a>: {
-               <a class="tag" href="../../objects/interval/">"halfSteps"</a>: <a class="tag" href="../../objects/integer-signed/">9</a>,
-               <a class="tag" href="../../objects/interval/">"staffDistance"</a>: <a class="tag" href="../../objects/integer-signed/">5</a>
-            },
-            <b class="markuphl"><a class="tag" href="../../objects/part-transposition/">"keyFifthsFlipAt"</a>:</b> <b class="markuphl"><a class="tag" href="../../objects/integer-signed/">7</a></b>
-         }
+         <a class="tag" href="../../objects/part/">"name"</a>: <a class="tag" href="../../objects/part-name/">"in E♭ +7"</a>
       },
       {
          <a class="tag" href="../../objects/part/">"id"</a>: <a class="tag" href="../../objects/id/">"eflat-flipat-none"</a>,
@@ -151,19 +155,23 @@
                      }
                   }
                ],
-               <a class="tag" href="../../objects/part-measure/">"sequences"</a>: []
+               <a class="tag" href="../../objects/part-measure/">"sequences"</a>: [],
+               <b class="markuphl"><a class="tag" href="../../objects/part-measure/">"transpositions"</a>:</b> <b class="markuphl">[</b>
+                  <b class="markuphl">{</b>
+                     <b class="markuphl"><a class="tag" href="../../objects/positioned-transposition/">"transposition"</a>:</b> <b class="markuphl">{</b>
+                        <b class="markuphl"><a class="tag" href="../../objects/transposition/">"interval"</a>:</b> <b class="markuphl">{</b>
+                           <b class="markuphl"><a class="tag" href="../../objects/interval/">"halfSteps"</a>:</b> <b class="markuphl"><a class="tag" href="../../objects/integer-signed/">9</a>,</b>
+                           <b class="markuphl"><a class="tag" href="../../objects/interval/">"staffDistance"</a>:</b> <b class="markuphl"><a class="tag" href="../../objects/integer-signed/">5</a></b>
+                        <b class="markuphl">}</b>
+                     <b class="markuphl">}</b>
+                  <b class="markuphl">}</b>
+               <b class="markuphl">]</b>
             },
             {
                <a class="tag" href="../../objects/part-measure/">"sequences"</a>: []
             }
          ],
-         <a class="tag" href="../../objects/part/">"name"</a>: <a class="tag" href="../../objects/part-name/">"in E♭ (no flip)"</a>,
-         <b class="markuphl"><a class="tag" href="../../objects/part/">"transposition"</a>:</b> <b class="markuphl">{</b>
-            <b class="markuphl"><a class="tag" href="../../objects/part-transposition/">"interval"</a>:</b> <b class="markuphl">{</b>
-               <b class="markuphl"><a class="tag" href="../../objects/interval/">"halfSteps"</a>:</b> <b class="markuphl"><a class="tag" href="../../objects/integer-signed/">9</a>,</b>
-               <b class="markuphl"><a class="tag" href="../../objects/interval/">"staffDistance"</a>:</b> <b class="markuphl"><a class="tag" href="../../objects/integer-signed/">5</a></b>
-            <b class="markuphl">}</b>
-         <b class="markuphl">}</b>
+         <a class="tag" href="../../objects/part/">"name"</a>: <a class="tag" href="../../objects/part-name/">"in E♭ (no flip)"</a>
       }
    ]
 }</div>
