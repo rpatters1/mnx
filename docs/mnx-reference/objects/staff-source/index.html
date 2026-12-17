@@ -116,6 +116,17 @@
 </tr>
 
 <tr>
+    <td><nobr><b>primary</b></nobr></td>
+    <td>
+        
+        <a href="../boolean/">boolean</a>
+        
+    </td>
+    <td>No</td>
+    <td>Whether this is the primary source of the <a href="../staff/">staff</a> that contains it. The primary source supplies the staff's clefs, staff configs, string configs and transposition, taken from this source's part and its "staff" number. The transposition includes how key signatures are written in transposed scores and the part's "prefersWrittenPitches" setting.<br><br>At most one source of a staff may have this set to true. If none does, the first source is the primary source. If no other source sets "primary" to true, the first source must not explicitly set "primary" to false.<br><br>We recommend never setting "primary" to false. Omit it instead.<br><br>If not provided, the default value is false.</td>
+</tr>
+
+<tr>
     <td><nobr><b>stem</b></nobr></td>
     <td>
         

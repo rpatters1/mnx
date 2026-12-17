@@ -2561,8 +2561,50 @@
           "$ref": "#/$defs/label-ref"
         },
         "sources": {
+          "contains": {
+            "properties": {
+              "primary": {
+                "const": true
+              }
+            },
+            "required": [
+              "primary"
+            ]
+          },
+          "if": {
+            "not": {
+              "contains": {
+                "properties": {
+                  "primary": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "primary"
+                ]
+              }
+            }
+          },
           "items": {
             "$ref": "#/$defs/staff-source"
+          },
+          "maxContains": 1,
+          "minContains": 0,
+          "then": {
+            "prefixItems": [
+              {
+                "not": {
+                  "properties": {
+                    "primary": {
+                      "const": false
+                    }
+                  },
+                  "required": [
+                    "primary"
+                  ]
+                }
+              }
+            ]
           },
           "type": "array"
         },
@@ -2592,10 +2634,52 @@
           "$ref": "#/$defs/measure-rhythmic-position"
         },
         "sources": {
+          "contains": {
+            "properties": {
+              "primary": {
+                "const": true
+              }
+            },
+            "required": [
+              "primary"
+            ]
+          },
+          "if": {
+            "not": {
+              "contains": {
+                "properties": {
+                  "primary": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "primary"
+                ]
+              }
+            }
+          },
           "items": {
             "$ref": "#/$defs/staff-source"
           },
+          "maxContains": 1,
+          "minContains": 0,
           "minItems": 1,
+          "then": {
+            "prefixItems": [
+              {
+                "not": {
+                  "properties": {
+                    "primary": {
+                      "const": false
+                    }
+                  },
+                  "required": [
+                    "primary"
+                  ]
+                }
+              }
+            ]
+          },
           "type": "array"
         },
         "staff": {
@@ -2699,6 +2783,9 @@
         },
         "part": {
           "$ref": "#/$defs/id"
+        },
+        "primary": {
+          "type": "boolean"
         },
         "staff": {
           "$ref": "#/$defs/staff-number"

@@ -94,7 +94,7 @@
         
     </td>
     <td>No</td>
-    <td>If provided, the referenced name should be rendered to the left of the staff. If its "target" is omitted, consuming software should use the part from this staff's first source.<br><br>By using this instead of the "label" attribute, you can avoid needing to duplicate a part's name in an MNX document.</td>
+    <td>If provided, the referenced name should be rendered to the left of the staff. If its "target" is omitted, consuming software should use the part of this staff's primary staff source.<br><br>By using this instead of the "label" attribute, you can avoid needing to duplicate a part's name in an MNX document.</td>
 </tr>
 
 <tr>
@@ -108,7 +108,7 @@
         
     </td>
     <td>Yes</td>
-    <td></td>
+    <td>The sources whose notation is displayed on this staff. At most one source may have "primary": true. If none does, the first source is the primary source.<br><br>Notes from every source are written using the staff's clefs, staff configs, string configs and transposition, which the primary source supplies, rather than their own part's. For example, when a B-flat clarinet source shares a staff with a non-transposing primary source, the clarinet's notes are written at concert pitch.<br><br>Each source's dynamics are written. A source with a "voice" filter supplies the dynamics that specify its voice and the dynamics that specify no voice. When more than one source supplies the same dynamic object (the same location in the document), consuming software may show it once. Separate dynamic objects with the same value are each written.</td>
 </tr>
 
 <tr>
